@@ -148,6 +148,16 @@ The results demonstrate Bell-state correlations, entanglement swapping, the effe
 
 The QAOA implementation provides an initial framework for optimization-based route selection in quantum networks.
 
+Conclusion
+
+The project demonstrates the integration of quantum communication simulation and quantum optimization for quantum network applications.
+
+Bell-state generation and entanglement swapping were simulated using Qiskit. Depolarizing noise was introduced to investigate its effect on quantum-state correlations. The noisy-state fidelity was calculated as 93.875%.
+
+Furthermore, network routing was formulated as a QUBO optimization problem and a two-qubit QAOA implementation was developed to select among candidate routes.
+
+The project provides a foundation for exploring noise-aware quantum network optimization and more advanced quantum routing algorithms.
+
 Author
 
 Shaik Shafa Sulthana
